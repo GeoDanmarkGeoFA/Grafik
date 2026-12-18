@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="a" data-name="ICONS" xmlns="http://www.w3.org/2000/svg" width="5.5mm" height="5.5mm" viewBox="0 0 15.591 15.591">
+  <g id="b" data-name="yjZhw2">
+    <g>
+      <path d="M5.604,9.522l-1.594.005c-.188,0-.358-.135-.358-.331l-.003-1.194-.155-.002c-.051,0-.087-.051-.084-.092.003-.052.039-.088.095-.088h1.147s-.001-.294-.001-.294c0-.054.038-.096.089-.097.046,0,.092.036.092.091v.3s1.231,0,1.231,0c.057,0,.094.036.097.088.003.041-.034.091-.085.092l-.154.002v1.164C5.922,9.342,5.8,9.521,5.604,9.522Z" fill="#fff"/>
+      <path d="M8.88,9.447c-.01.047-.04.072-.086.079h-1.816c-.045,0-.088-.023-.099-.068l-.134-.579c-.012-.049.023-.109.079-.109h3.488c.058,0,.091.037.095.083.004.052-.035.097-.093.097h-1.319S8.88,9.447,8.88,9.447Z" fill="#fff"/>
+    </g>
+  </g>
+  <polyline points="3.673 12.82 3.673 10.426 8.925 10.426 8.925 12.82" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width=".716"/>
+  <g>
+    <circle cx="10.682" cy="4.881" r="1.003" fill="#fff"/>
+    <line x1="8.224" y1="4.881" x2="8.823" y2="4.881" fill="none" stroke="#fff" stroke-linecap="round" stroke-miterlimit="10" stroke-width=".5"/>
+    <line x1="12.542" y1="4.881" x2="13.141" y2="4.881" fill="none" stroke="#fff" stroke-linecap="round" stroke-miterlimit="10" stroke-width=".5"/>
+    <line x1="8.944" y1="6.619" x2="9.368" y2="6.195" fill="none" stroke="#fff" stroke-linecap="round" stroke-miterlimit="10" stroke-width=".5"/>
+    <line x1="11.997" y1="3.566" x2="12.421" y2="3.142" fill="none" stroke="#fff" stroke-linecap="round" stroke-miterlimit="10" stroke-width=".5"/>
+    <line x1="10.683" y1="7.339" x2="10.683" y2="6.74" fill="none" stroke="#fff" stroke-linecap="round" stroke-miterlimit="10" stroke-width=".5"/>
+    <line x1="10.683" y1="3.022" x2="10.683" y2="2.422" fill="none" stroke="#fff" stroke-linecap="round" stroke-miterlimit="10" stroke-width=".5"/>
+    <line x1="12.421" y1="6.619" x2="11.997" y2="6.195" fill="none" stroke="#fff" stroke-linecap="round" stroke-miterlimit="10" stroke-width=".5"/>
+    <line x1="9.368" y1="3.566" x2="8.944" y2="3.142" fill="none" stroke="#fff" stroke-linecap="round" stroke-miterlimit="10" stroke-width=".5"/>
+  </g>
+</svg>

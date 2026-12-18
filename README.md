@@ -27,7 +27,7 @@ Inde i hver temamappe ligger ikonerne sorteret efter udformning (`cirkel`, `firk
 
 **Filnavne** følger mønstret `<Navn>_<tema>_<kode>`, fx `Baalhytte_5800_3091.svg`. Koden svarer til facilitetstypens kode i GeoFA (feltet `facil_ty_k`), så et ikon kan kobles direkte til data.
 
-Mapperne, der ender på `_Piktogrammer`, indeholder de samme ikoner med navne uden kode (fx `BAALHYTTE.svg`).
+Mapperne med endelsen `_Piktogrammer` indeholder en ældre version af piktogrammerne fra før samarbejdet med Naturstyrelsen (NST). De er bevaret, så eksisterende systemer, der bruger dem, fortsat fungerer. Vi anbefaler kraftigt at bruge de nyeste piktogrammer, som ligger i mapperne uden endelsen `_Piktogrammer`.
 
 ## Sådan bruger du det
 
